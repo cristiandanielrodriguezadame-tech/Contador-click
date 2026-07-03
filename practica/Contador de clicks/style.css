@@ -1,0 +1,32 @@
+body {
+  font-family: Arial, sans-serif;
+  display: flex; 
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  background-color: #f0f0f0;
+}
+.contador {
+    width: 300px;
+    background-color: #7209b7;
+    text-align: center;
+    box-shadow: 0px 5px 30px rgba(0, 0, 0, 0.2);
+}
+.contador__clicks {
+    font-size: 48px;
+    margin-bottom: 20px;
+    color: #ffffff;
+}
+.contador__boton-Aumentar, .contador__boton-Disminuir, .contador__boron-reset {
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #4a00e0;
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+margin-right: 8px;
+cursor: pointer;
+font-weight: bold;
+margin-bottom: 10px;
+}
